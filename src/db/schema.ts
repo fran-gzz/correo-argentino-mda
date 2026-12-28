@@ -1123,6 +1123,35 @@ export const titleFavorites = sqliteTable(
   }),
 );
 
+/**
+ * Plantillas para crear tickets asociadas a un título estandarizado.
+ * Contenido curado desde `src/config/title-templates.json` (seed idempotente).
+ * `placeholders` = array JSON de nombres, p. ej. ["nombre","equipo"].
+ */
+export const titleTemplates = sqliteTable(
+  "title_templates",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    titleId: integer("title_id")
+      .notNull()
+      .references(() => titles.id, { onDelete: "cascade" }),
+    sort: integer("sort").notNull().default(0),
+    body: text("body").notNull(),
+    placeholders: text("placeholders").notNull().default("[]"),
+    active: integer("active", { mode: "boolean" }).notNull().default(true),
+    createdAt: integer("created_at", { mode: "timestamp" })
+      .notNull()
+      .$defaultFn(() => new Date()),
+    updatedAt: integer("updated_at", { mode: "timestamp" })
+      .notNull()
+      .$defaultFn(() => new Date())
+      .$onUpdateFn(() => new Date()),
+  },
+  (table) => ({
+    titleIdIdx: index("title_templates_title_id_idx").on(table.titleId),
+  }),
+);
+
 // 18. AUTOMATIZACIONES — ETAPAS DEL WORKFLOW (plantilla global configurada por admin)
 
 export const workflowStages = sqliteTable(

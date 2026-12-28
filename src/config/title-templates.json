@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "source": "scripts/analyze-title-cases.mts",
+  "placeholders": {
+    "nombre": "Persona que reporta",
+    "usuario": "Cuenta de usuario",
+    "equipo": "Terminal / PC / hostname / dispositivo",
+    "detalle del problema": "Texto libre con el detalle del inconveniente",
+    "telefono": "Teléfono de contacto",
+    "ip": "IP del equipo o terminal",
+    "número de operador": "Número de operador de Mosaic",
+    "tipo de envío": "Tipo de envío o reimpresión",
+    "cantidad": "Cantidad de etiquetas/encomiendas",
+    "monto": "Monto declarado",
+    "motivo de reimpresión": "Motivo de la reimpresión",
+    "número de línea": "Número de línea telefónica",
+    "franja horaria": "Franja horaria de contacto"
+  },
+  "titles": [
+    {
+      "id": 57,
+      "name": "Enlace - Caida de vinculo",
+      "variants": [
+        {
+          "text": "Se comunica [nombre] reportando caída del vínculo. [detalle del problema]. Contacto: [teléfono].",
+          "placeholders": ["nombre", "detalle del problema", "teléfono"]
+        },
+        {
+          "text": "Desde el monitoreo se observa el enlace caído. [detalle del problema].",
+          "placeholders": ["detalle del problema"]
+        }
+      ]
+    },
+    {
+      "id": 489,
+      "name": "Mosaic - No host",
+      "variants": [
+        {
+          "text": "[nombre] se comunica e informa que no puede operar con normalidad: en la terminal [equipo] aparece el mensaje NO HOST. [detalle del problema].",
+          "placeholders": ["nombre", "equipo", "detalle del problema"]
+        },
+        {
+          "text": "Datos requeridos:\n• IP terminal: [ip]\n• Nombre terminal: [equipo]\n• Operador: [usuario]",
+          "placeholders": ["ip", "equipo", "usuario"]
+        },
+        {
+          "text": "[nombre] reporta NO HOST en la terminal [equipo]. [detalle del problema]. Se verifica ping a PC y servidor.",
+          "placeholders": ["nombre", "equipo", "detalle del problema"]
+        }
+      ]
+    },
+    {
+      "id": 383,
+      "name": "STS - Desconexión de agentes",
+      "variants": [
+        {
+          "text": "Se comunican de OPT y reportan problemas con los agentes. [detalle del problema].",
+          "placeholders": ["detalle del problema"]
+        },
+        {
+          "text": "Desde OPT informan que los agentes se encuentran desconectados. [detalle del problema].",
+          "placeholders": ["detalle del problema"]
+        },
+        {
+          "text": "Se reporta desconexión de agentes en la sucursal. [detalle del problema].",
+          "placeholders": ["detalle del problema"]
+        }
+      ]
+    },
+    {
+      "id": 471,
+      "name": "WEB - No se puede acceder al sitio WEB",
+      "variants": [
+        {
+          "text": "Se comunica [nombre] reportando que en [equipo] no le carga ninguna página. [detalle del problema].",
+          "placeholders": ["nombre", "equipo", "detalle del problema"]
+        },
+        {
+          "text": "El usuario [usuario] informa que no puede acceder al sitio web. [detalle del problema].",
+          "placeholders": ["usuario", "detalle del problema"]
+        },
+        {
+          "text": "[nombre] reporta problemas de internet en el puesto. [detalle del problema].",
+          "placeholders": ["nombre", "detalle del problema"]
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "name": "Línea - Alta de línea",
+      "variants": [
+        {
+          "text": "Agradeceré la gestión ante MMobile para dar de alta la línea telefónica [número de línea] en Office Track -Distribución-. Corresponde a un distribuidor que utiliza su celular personal. [detalle del problema].",
+          "placeholders": ["número de línea", "detalle del problema"]
+        },
+        {
+          "text": "Solicito alta de línea [número de línea] en Office Track para [nombre] ([usuario]). [detalle del problema].",
+          "placeholders": ["número de línea", "nombre", "usuario", "detalle del problema"]
+        },
+        {
+          "text": "Se requiere dar de alta la línea [número de línea] en Office Track -Distribución-. [detalle del problema].",
+          "placeholders": ["número de línea", "detalle del problema"]
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "name": "Mosaic - Reimpresion de label",
+      "variants": [
+        {
+          "text": "Datos de Impresión de Label:\n• Terminal: [equipo]\n• Número de operador de Mosaic: [número de operador]\n• Tipo: [tipo de envío]\n• Cantidad: [cantidad]\n• Monto: [monto]\n• Motivo de la reimpresión: [motivo de reimpresión]",
+          "placeholders": ["equipo", "número de operador", "tipo de envío", "cantidad", "monto", "motivo de reimpresión"]
+        },
+        {
+          "text": "[nombre] informa reimpresión de label.\n• Tipo de reimpresión: [tipo de envío]\n• Cantidad: [cantidad]\n• Monto: [monto]\n• Terminal: [equipo]\n• Operador: [número de operador]",
+          "placeholders": ["nombre", "tipo de envío", "cantidad", "monto", "equipo", "número de operador"]
+        },
+        {
+          "text": "Se solicita reimpresión de label en la terminal [equipo]. Tipo: [tipo de envío]. Motivo: [motivo de reimpresión].",
+          "placeholders": ["equipo", "tipo de envío", "motivo de reimpresión"]
+        }
+      ]
+    },
+    {
+      "id": 527,
+      "name": "Mosaic - Error de CAI",
+      "variants": [
+        {
+          "text": "Datos requeridos:\n• Número de contacto: [teléfono]\n• Observaciones: [detalle del problema]",
+          "placeholders": ["teléfono", "detalle del problema"]
+        },
+        {
+          "text": "[nombre] informa que al intentar cobrar una factura le figura Error en CAI. [detalle del problema].",
+          "placeholders": ["nombre", "detalle del problema"]
+        },
+        {
+          "text": "Error de CAI al facturar. [detalle del problema]. Terminal: [equipo].",
+          "placeholders": ["detalle del problema", "equipo"]
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "name": "HH - Configuración",
+      "variants": [
+        {
+          "text": "Se comunica [nombre] para reportar inconvenientes con el dispositivo HH [equipo]. [detalle del problema]. Contacto: [teléfono]. Franja: [franja horaria].",
+          "placeholders": ["nombre", "equipo", "detalle del problema", "teléfono", "franja horaria"]
+        },
+        {
+          "text": "[nombre] informa problemas con la aplicación Office Track a través del dispositivo HH [equipo]. [detalle del problema].",
+          "placeholders": ["nombre", "equipo", "detalle del problema"]
+        },
+        {
+          "text": "Equipo [equipo]: [detalle del problema].",
+          "placeholders": ["equipo", "detalle del problema"]
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "name": "Mosaic - Consulta",
+      "variants": [
+        {
+          "text": "[nombre] consulta por inconveniente en Mosaic. [detalle del problema].",
+          "placeholders": ["nombre", "detalle del problema"]
+        },
+        {
+          "text": "Al ingresar a Mosaic en la terminal [equipo] se presenta el siguiente comportamiento: [detalle del problema].",
+          "placeholders": ["equipo", "detalle del problema"]
+        },
+        {
+          "text": "Usuario [usuario] en PC [equipo]: [detalle del problema].",
+          "placeholders": ["usuario", "equipo", "detalle del problema"]
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "name": "MidPoint - Cambio de mail registrado",
+      "variants": [
+        {
+          "text": "Se recibe email de [nombre] solicitando actualizar el email de su Comunidad Correo. [detalle del problema].",
+          "placeholders": ["nombre", "detalle del problema"]
+        },
+        {
+          "text": "[nombre] solicita cambio de correo registrado. [detalle del problema].",
+          "placeholders": ["nombre", "detalle del problema"]
+        },
+        {
+          "text": "Se recibe solicitud de [nombre] para actualizar el email de su Comunidad Correo.",
+          "placeholders": ["nombre"]
+        }
+      ]
+    }
+  ]
+}
